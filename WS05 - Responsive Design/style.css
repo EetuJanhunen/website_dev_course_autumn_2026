@@ -1,0 +1,100 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #eee4e4;
+    margin: 20px;
+    color: #2b2a2a;
+}
+
+
+.reagoiva {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.sarake {
+    flex: 1;
+    padding: 20px;
+    background-color: aliceblue;
+    border: whitesmoke;
+    border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+    .sarake {
+        flex: 75%;
+    }
+}
+
+.valokuva {
+    max-width: 800px;
+    margin: 20px;
+}
+
+.reagoivakuva {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+}
+
+.laatikko {
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    border: white;
+}
+
+@media (max-width: 600px) {
+    .laatikko {
+        background-color: red;
+    }
+}
+
+@media (min-width: 601px) {
+    .laatikko {
+        background-color: green;
+    }
+}
+
+.navi {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.navi .navilista {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin: 0;
+    padding: 0%;
+}
+
+.navilista a {
+    color: black;
+    text-decoration:solid;
+}
+
+
+
+
+.valikko {
+    display: none;
+    background-color:darkgray;
+    color:white;
+    border:1px whitesmoke;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .navi .navilista {
+        display: none;
+    }
+
+    .navi .valikko {
+        display: block;
+    }
+}
