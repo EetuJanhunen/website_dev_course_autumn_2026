@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eetun Workshop 06 - Bootstrap</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="BT.css">
+
+</head>
+<body>
+  
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Sivun navigointi</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigaatio" aria-controls="navigaatio" aria-expanded="false" aria-label="Avaa tai sulje navigaatio">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navigaatio">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Etusivu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Tietoa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Yhteystiedot</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mt-4">
+
+      <h1>WS06 - Bootstrap</h1>
+
+    
+    <div class="container">
+            <div class="row">
+                <div class="col-md-4 col-12 bg-light border p-3">Sarake 1</div>
+                <div class="col-md-4 col-12 bg-light border p-3">Sarake 2</div>
+                <div class="col-md-4 col-12 bg-light border p-3">Sarake 3</div>
+            </div>
+        </div>
+        
+    <h2 class="mt-4">Painikkeet</h2>
+    
+    <button class="btn btn-primary">Ensimmäinen</button>
+    <button class="btn btn-secondary">Toinen</button>
+    <button class="btn btn-info">Kolmas</button>
+    <button class="btn btn-success">Onnistui!</button>
+    <button class="btn btn-danger">Epäonnistui!</button>
+
+
+    <h2 class="mt-4">Kuva</h2>
+
+        <div class="card" style="width: 18rem; max-width: 100%;">
+            <img src="Volkswagen%20kuva/Volkswagen.jpg" class="card-img-top" alt="Kuva autosta.">
+            <div class="card-body">
+                <h2 class="card-title">Volkswagen</h2>
+                <p class="card-text">Tässä on kuva Volkswagen-ajoneuvosta.</p>
+                <a href="#" class="btn btn-primary">Lue lisää</a>
+            </div>
+        </div>
+
+    <h2 class="mt-4">Ilmoitukset</h2>
+
+        <div class="alert alert-warning" role="alert">
+            Varoitusilmoitus!
+        </div>
+
+        <div class="alert alert-success" role="alert">
+            Toiminto onnistui!
+        </div>
+
+        <div class="alert alert-danger" role="alert">
+            Tapahtui virhe!
+        </div>
+
+        <div class="alert alert-info" role="alert">
+            Tämä on tiedote!
+        </div>
+
+    </main>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
