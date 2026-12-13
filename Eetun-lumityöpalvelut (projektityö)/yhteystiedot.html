@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eetun lumityöpalvelut - Yhteystiedot</title>
+    <link rel="stylesheet" href="tyyli.css">
+</head>
+<body>
+    <header>
+        <h1>Eetun lumityöpalvelut</h1>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Etusivu</a></li>
+                <li><a href="palvelut.html">Palvelut</a></li>
+                <li><a href="hinnasto.html">Hinnasto</a></li>
+                <li><a class="aktiivinen" href="yhteystiedot.html">Yhteystiedot</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<main>
+    <section>
+        <h2>Yhteystiedot</h2>
+
+        <p>Tarvitsetko apua lumitöissä? Tai haluatko kysyä lisää palveluistamme? Ota rohkeasti yhteyttä!</p>
+
+        <h3>Eetun lumityöpalvelut</h3>
+
+        <p>
+            Yhteyshenkilö: Eetu Janhunen<br>
+            Toiminta-alue: Uudenmaan alue tai sopimuksen mukaan<br>
+            Palveluajat: Sopimuksen mukaan<br>
+        </p>
+    </section>
+
+    <section>
+        <h2>Pyydä tarjous</h2>
+
+        <p>Täytä alla oleva lomake ja kerro, millaisiin lumutöihin tarvitset apua.</p>
+
+        <p>Tähdellä (*) merkityt kentät ovat pakollisia.</p>
+
+        <form class="tarjouslomake">
+            <label for="nimi">Nimi: *</label>
+            <input type="text" id="nimi" name="nimi" required>
+
+            <label for="sahkoposti">Sähköposti: *</label>
+            <input type="email" id="sahkoposti" name="sahkoposti" required>
+
+            <label for="puhelinnumero">Puhelinnumero:</label>
+            <input type="tel" id="puhelinnumero" name="puhelinnumero">
+
+            <label for="paikkakunta">Paikkakunta: *</label>
+            <input type="text" id="paikkakunta" name="paikkakunta" required>
+
+            <label for="palvelu">Valitse palvelu: *</label>
+            <select id="palvelu" name="palvelu" required>
+                <option value="">Valitse palvelu</option>
+                <option value="pihatyot">Pihojen lumityöt</option>
+                <option value="kavelyvaylat">Kävelyväylien lumityöt</option>
+                <option value="hiekoitus">Hiekoitus</option>
+                <option value="lumenpudotus">Kattojen lumenpudotus</option>
+                <option value="muu">Useampi palvelu tai muu tarve</option>
+                </select>
+
+                <label for="viesti">Lisätietoja: *</label>
+                <textarea id="viesti" name="viesti" rows="5" required></textarea>
+
+                <button type="submit" class="näppäin" disabled>Lähetä tarjouspyyntö</button>
+                <button type="reset" class="näppäin">Tyhjennä lomake</button>
+                <p class="lomakehuomautus">Lähetä tarjouspyyntö on lukittu tarkoituksella tässä tapauksessa.</p>
+        </form>
+    </section>
+
+    <section>
+        <h2>Toiminta-alueemme</h2>
+        <p>Toiminta-alueemme kattaa Uudenmaan alueen, mutta voimme sopia myös muista alueista tarpeen mukaan.</p>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Eetun lumityöpalvelut</p>
+</footer>
+
+
+</body>
+</html>
